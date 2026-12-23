@@ -1,15 +1,95 @@
-# Saw Shel Nay Say — Portfolio 2027
 
-Static portfolio built with HTML, CSS and JavaScript. No dependencies or build steps are necessary.
+# Saw Shel Nay Say | Personal Portfolio
 
-## Open locally
-Extract the ZIP and double-click index.html, or open the extracted folder in VS Code and use a local static server.
+A professional, responsive personal portfolio showcasing my technical skills, projects, education, and experience in Network Engineering, Network Automation, Cloud Computing, and AI Application Development.
 
-## Files
-- index.html — main page and profile content
-- style.css — responsive styling
-- app.js — project descriptions, filters and detail dialogs
-- documents/ — downloadable résumé and CV
+## About Me
 
-## Hosting
-Upload the extracted files (not the ZIP itself) to your web hosting provider. The root folder containing index.html is the static site root. Before publishing publicly, check the contact details and the personal information in both PDF documents.
+I am an Information Technology student at Siam University, Thailand, with a strong interest in building reliable networks, automating IT infrastructure, and developing cloud-based applications.
+
+I am currently seeking an IT internship starting in January 2027.
+
+## Portfolio Features
+
+- Responsive design for desktop and mobile
+- Modern dark-themed interface
+- Interactive project filtering
+- Detailed project descriptions
+- Technical skills and work experience
+- Downloadable Resume and CV
+- GitHub and LinkedIn integration
+
+## Featured Projects
+
+| Project | Description |
+|---|---|
+| NetHeal | Network monitoring and automated fault recovery using Python, Netmiko, and GNS3. Currently in development. |
+| Enterprise Campus Network | Enterprise network simulation using OSPF, VLANs, HSRP, STP, and EtherChannel. |
+| AI Document Assistant | AI-powered document retrieval and question-answering application using FastAPI, PostgreSQL, pgvector, and Docker. |
+| AI Cloud Monitor | AWS infrastructure deployment project using CloudFormation. |
+| Library Reservation System | Firebase-based library website and piano reservation application. |
+| Routing and Switching Labs | Practical Cisco networking labs covering routing, switching, IPv6, and redundancy. |
+
+## Technologies Used
+
+### Portfolio Website
+- HTML5
+- CSS3
+- JavaScript
+
+### Technical Skills
+- Networking: Cisco IOS, GNS3, Packet Tracer, Wireshark
+- Automation: Python, Netmiko, Jinja2, YAML
+- Cloud: AWS, CloudFormation, Firebase
+- Backend: FastAPI, Flask
+- Database: PostgreSQL, MySQL, pgvector
+- DevOps: Git, GitHub, Docker
+
+## Project Structure
+
+```text
+personal-portfolio/
+├── index.html
+├── style.css
+├── app.js
+├── documents/
+│   ├── Saw_Shel_Nay_Say_Resume_2027.pdf
+│   └── Saw_Shel_Nay_Say_CV_2027.pdf
+└── README.md
+```
+
+## Getting Started
+
+1. Clone or download this repository.
+2. Open the project folder in Visual Studio Code.
+3. Open index.html using Live Server.
+
+No additional dependencies are required.
+
+## Internship Availability
+
+- Start Date: January 1, 2027
+- Duration: Negotiable, subject to university requirements
+- Preferred Location: Bangkok, Thailand
+
+## Career Interests
+
+- Network Engineering
+- Network Automation
+- IT Infrastructure and Support
+- Cloud Engineering
+- AI Application Development
+
+## Connect With Me
+
+- GitHub: https://github.com/shelnay-101
+- LinkedIn: https://www.linkedin.com/in/saw-shel-nay-say-94740a2b9/
+- Email: sawshelnaysay@gmail.com
+
+## Author
+
+**Saw Shel Nay Say**
+
+Information Technology Student | Siam University
+
+© 2027 Saw Shel Nay Say. All rights reserved.
