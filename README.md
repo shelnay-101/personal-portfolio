@@ -53,8 +53,8 @@ personal-portfolio/
 ├── style.css
 ├── app.js
 ├── documents/
-│   ├── Saw_Shel_Nay_Say_Resume_2027.pdf
-│   └── Saw_Shel_Nay_Say_CV_2027.pdf
+│   ├── Saw_Shel_Nay_Say_Resume.pdf
+│   └── Saw_Shel_Nay_Say_CV.pdf
 └── README.md
 ```
 
