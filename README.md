@@ -7,6 +7,8 @@ A professional, responsive personal portfolio showcasing my technical skills, pr
 
 I am an Information Technology student at Siam University, Thailand, with a strong interest in building reliable networks, automating IT infrastructure, and developing cloud-based applications.
 
+I currently work part-time as a Library Assistant at Siam University Library (December 2026 – present), supporting library services, basic IT troubleshooting, digital library applications, and documentation. My expected graduation is December 2027.
+
 I am currently seeking an IT internship starting in January 2027.
 
 ## Portfolio Features
